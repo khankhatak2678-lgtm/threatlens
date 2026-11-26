@@ -1,0 +1,6 @@
+streamlit>=1.40.0,<2.0
+requests>=2.31.0,<3.0
+python-whois>=0.9.4,<1.0
+ipwhois>=1.2.0,<2.0
+google-genai>=2.12.1
+python-dotenv>=1.0.0,<2.0
